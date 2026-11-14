@@ -1,7 +1,7 @@
 {
-    "versionCode":  35,
-    "versionName":  "0.5.29",
-    "apkUrl":  "https://raw.githubusercontent.com/lilyafenixl-spec/teser-updates/main/apk/teser-0.5.29.apk",
-    "sha256":  "2201a0141ec5138852c48d50847d1a14dc0646950af46800ca1e10f673ff3c5e",
-    "size":  10502964
+  "versionCode": 36,
+  "versionName": "0.5.30",
+  "apkUrl": "https://raw.githubusercontent.com/lilyafenixl-spec/teser-updates/main/apk/teser-0.5.30.apk",
+  "sha256": "ab9cd10d56045aa58fe651e7a85b9268c37c5c8f4b817f4e116ce26bcadb6192",
+  "size": 10502960
 }
